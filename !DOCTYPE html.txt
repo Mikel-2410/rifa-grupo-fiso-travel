@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Rifa Grupo FISO Travel</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background-color: #f0f8ff; }
+    h1 { color: #2c3e50; }
+    label, select, input { display: block; margin: 10px 0; }
+    button { padding: 10px 20px; background-color: #3498db; color: white; border: none; cursor: pointer; }
+    button:hover { background-color: #2980b9; }
+  </style>
+</head>
+<body>
+  <h1>🎉 Rifa Grupo FISO Travel</h1>
+  <form id="formulario-rifa">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="telefono">Teléfono:</label>
+    <input type="tel" id="telefono" name="telefono" required>
+
+    <label for="numero">Selecciona tu número:</label>
+    <select id="numero" name="numero" required>
+      <option value="">-- Elige un número --</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <!-- Agrega más opciones según los números disponibles -->
+    </select>
+
+    <button type="submit">Participar</button>
+  </form>
+
+  <script>
+    document.getElementById("formulario-rifa").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value;
+      const telefono = document.getElementById("telefono").value;
+      const numero = document.getElementById("numero").value;
+
+      alert(`¡Gracias por participar, ${nombre}! Tu número es el ${numero}.`);
+      // Aquí podrías agregar lógica para guardar los datos en una base de datos o archivo
+    });
+  </script>
+</body>
+</html>
